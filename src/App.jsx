@@ -16,7 +16,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Bienvenido a Vite</h1>
+          <h1>Bienvenido a Vite rocio</h1>
           <p>
             Edita en <code>src/App.jsx</code> guarda y revisa <code>HMR</code>
           </p>
